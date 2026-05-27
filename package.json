@@ -11,7 +11,8 @@
     "check:knip": "knip",
     "check:lint": "eslint src",
     "test": "vitest run --coverage",
-    "ci": "bun run check && bun run test"
+    "ci": "bun run check && bun run test",
+    "release": "bunx bumpp && git push --tags"
   },
   "dependencies": {
     "@tauri-apps/api": "^2.0.0",
